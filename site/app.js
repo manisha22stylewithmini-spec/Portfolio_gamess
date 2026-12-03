@@ -234,16 +234,6 @@
 
   addEventListener('resize', () => { layout(); scribbleSoon(); });
 
-  /* ---------- Skills menu ---------- */
-  const skills = $('.skills');
-  $('.skills-menu').innerHTML = window.SKILLS.map((s) => `<li>${s}</li>`).join('');
-  $('.skills > button').addEventListener('click', (e) => {
-    e.stopPropagation();
-    const open = skills.classList.toggle('is-open');
-    e.currentTarget.setAttribute('aria-expanded', open);
-  });
-  document.addEventListener('click', () => skills.classList.remove('is-open'));
-
   /* ---------- Series interface ---------- */
   let cur = -1;
   const sDisc = $('.series-disc');

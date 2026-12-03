@@ -220,7 +220,6 @@ window.SERIES = [
   }
 ];
 
-window.SKILLS = ['Game design', 'UX research', 'UI design', 'Three.js / WebGL', 'Creative coding', 'Prototyping'];
 
 // The thinking behind the library itself (opened from "Thinking" in the menu).
 window.THINKING = {
