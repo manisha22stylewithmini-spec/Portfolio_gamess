@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manisha Baroliya — Game Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css?v=14">
+</head>
+<body>
+  <div class="frame">
+    <!-- Glass background: drifting colour blobs under frosted glass -->
+    <div class="bg-blobs" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+    <div class="bg-glass" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="top">
+      <a class="logo" href="#/" aria-label="Manisha Baroliya — home">
+        <img src="assets/logo.png" srcset="assets/logo.png 1x, assets/logo@2x.png 2x" alt="Manisha Baroliya" width="120" height="56">
+      </a>
+      <nav class="nav">
+        <a href="#/" class="is-active">Work</a>
+        <button type="button" class="think-btn" aria-haspopup="dialog">Thinking</button>
+        <a href="#hello" data-hello>Say hello</a>
+        <div class="skills">
+          <button type="button" aria-expanded="false">Skills <svg width="8" height="8" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <ul class="skills-menu"></ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- LIBRARY (main page) -->
+    <main id="library" class="view is-shown">
+      <section class="info">
+        <h1 class="info-title"><span></span></h1>
+        <dl class="info-table">
+          <div><dt>Focus</dt><dd data-k="focus"></dd></div>
+          <div><dt>Since</dt><dd data-k="since"></dd></div>
+          <div><dt>Scope</dt><dd data-k="scope"></dd></div>
+        </dl>
+        <div class="info-actions">
+          <button class="enter-btn" type="button">Enter series <span>→</span></button>
+          <button class="preview-btn" type="button">▶ Preview</button>
+        </div>
+      </section>
+
+      <div class="stage" id="stage" aria-label="Series library, drag or use arrows"></div>
+      <svg class="scribble" id="scribble" aria-hidden="true"><path pathLength="1"/></svg>
+
+      <div class="quotes" aria-live="polite"></div>
+
+      <div class="drag-hint">Drag · <span>←</span> <span>→</span></div>
+
+      <div class="pager">
+        <button class="round" data-dir="-1" aria-label="Previous series">←</button>
+        <span class="count"><b>01</b> / <span>09</span></span>
+        <button class="round" data-dir="1" aria-label="Next series">→</button>
+      </div>
+    </main>
+
+    <!-- SERIES (detail interface) -->
+    <section id="series" class="view" aria-hidden="true">
+      <div class="series-disc-wrap"><div class="series-disc"><div class="spin"></div><div class="sheen"></div></div></div>
+      <div class="series-body">
+        <p class="series-kicker"></p>
+        <h2 class="series-title"></h2>
+        <p class="series-kind"></p>
+        <p class="series-desc"></p>
+        <dl class="info-table series-table"></dl>
+        <div class="series-actions">
+          <button class="play-btn" type="button"></button>
+          <a class="ghost-btn" href="#/">← Library</a>
+        </div>
+        <section class="why" aria-labelledby="why-h">
+          <h3 class="tracks-head" id="why-h">Why I made this</h3>
+          <div class="why-steps"></div>
+        </section>
+        <h3 class="tracks-head">Tracklist</h3>
+        <ol class="tracks"></ol>
+      </div>
+      <nav class="series-nav">
+        <a class="sn-prev" href="#"></a>
+        <a class="sn-next" href="#"></a>
+      </nav>
+    </section>
+
+    <div class="edge-glass" aria-hidden="true"><i class="t"></i><i class="r"></i><i class="b"></i><i class="l"></i></div>
+    <a class="lib-pill" href="#/">← Library</a>
+  </div>
+
+  <!-- Series intro curtain: ruled lines, split title, rising disc -->
+  <div class="curtain" aria-hidden="true">
+    <i class="rule" style="--y:14%"></i><i class="rule" style="--y:38%"></i><i class="rule" style="--y:62%"></i><i class="rule" style="--y:86%"></i>
+    <div class="c-word c-w1"><span></span></div>
+    <div class="c-word c-w2"><span></span></div>
+    <div class="c-disc"><div class="spin"></div><div class="sheen"></div></div>
+  </div>
+
+  <!-- Thinking panel: the logic behind the library -->
+  <div class="think" hidden>
+    <div class="think-backdrop"></div>
+    <aside class="think-panel" role="dialog" aria-modal="true" aria-labelledby="think-h">
+      <button type="button" class="think-close" aria-label="Close">✕</button>
+      <p class="think-kicker">How I think</p>
+      <h2 id="think-h">The logic behind this library</h2>
+      <p class="think-intro"></p>
+      <ol class="think-points"></ol>
+    </aside>
+  </div>
+
+  <!-- Game player -->
+  <div class="player" hidden>
+    <div class="player-backdrop"></div>
+    <div class="player-shell" role="dialog" aria-modal="true" aria-labelledby="player-title">
+      <div class="player-bar">
+        <div class="player-id"><span class="player-disc"></span><div><small>Preview</small><b id="player-title" class="player-title"></b></div></div>
+        <div class="player-devices" role="group" aria-label="Preview size">
+          <button type="button" data-dev="desktop" class="is-on">Desktop</button>
+          <button type="button" data-dev="tablet">Tablet</button>
+          <button type="button" data-dev="mobile">Phone</button>
+        </div>
+        <div class="player-tools">
+          <button type="button" class="player-reload" aria-label="Reload preview">↻</button>
+          <a class="player-open" target="_blank" rel="noopener">Open in new tab ↗</a>
+          <button type="button" class="player-close" aria-label="Close preview">✕</button>
+        </div>
+      </div>
+      <p class="player-note" hidden></p>
+      <div class="player-stage">
+        <div class="player-frame"><iframe title="Project preview" allow="camera; microphone; fullscreen; autoplay; gyroscope; accelerometer"></iframe></div>
+        <div class="player-loading"><div class="pl-disc"></div><span>Loading preview…</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js?v=14"></script>
+  <script src="discs.js?v=14"></script>
+  <script src="app.js?v=14"></script>
+</body>
+</html>
