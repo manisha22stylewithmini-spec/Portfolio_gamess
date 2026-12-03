@@ -26,7 +26,7 @@
     splash.setAttribute('aria-hidden', 'true');
     splash.innerHTML = '<div class="mb-splash-in">' + logo +
       '<small>Manisha Baroliya presents</small><strong>' + game.replace(/</g, '&lt;') + '</strong>' +
-      '<em>Designed &amp; built by Manisha Baroliya</em></div>';
+      '<em>Designed &amp; customised by Manisha Baroliya</em></div>';
     document.body.appendChild(splash);
     setTimeout(function () { splash.classList.add('out'); }, embedded ? 1300 : 1900);
     setTimeout(function () { splash.remove(); }, 3000);
