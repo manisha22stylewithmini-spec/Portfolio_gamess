@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Manisha Baroliya">
+  <meta name="description" content="Manisha Baroliya, Product &amp; UX/UI Designer from New Delhi: a library of games and interactive experiments I designed and built.">
   <title>Manisha Baroliya — Game Library</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/logo.png">
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
   <div class="frame">
@@ -24,7 +26,7 @@
       <nav class="nav">
         <a href="#/" class="is-active">Work</a>
         <button type="button" class="think-btn" aria-haspopup="dialog">Thinking</button>
-        <a href="#hello" data-hello>Say hello</a>
+        <button type="button" class="hello-btn" aria-haspopup="dialog">Say hello</button>
         <div class="skills">
           <button type="button" aria-expanded="false">Skills <svg width="8" height="8" viewBox="0 0 10 10"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
           <ul class="skills-menu"></ul>
@@ -108,6 +110,13 @@
       <h2 id="think-h">The logic behind this library</h2>
       <p class="think-intro"></p>
       <ol class="think-points"></ol>
+      <section class="hello" id="hello" aria-labelledby="hello-h">
+        <img class="hello-logo" src="assets/logo.png" srcset="assets/logo.png 1x, assets/logo@2x.png 2x" alt="Manisha Baroliya" width="150" height="70">
+        <p class="think-kicker">Say hello</p>
+        <h2 id="hello-h">Hi, I'm Manisha</h2>
+        <p class="hello-bio"></p>
+        <ul class="hello-links"></ul>
+      </section>
     </aside>
   </div>
 
@@ -136,8 +145,8 @@
     </div>
   </div>
 
-  <script src="data.js?v=14"></script>
-  <script src="discs.js?v=14"></script>
-  <script src="app.js?v=14"></script>
+  <script src="data.js?v=15"></script>
+  <script src="discs.js?v=15"></script>
+  <script src="app.js?v=15"></script>
 </body>
 </html>

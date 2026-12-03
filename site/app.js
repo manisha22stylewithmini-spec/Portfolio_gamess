@@ -410,7 +410,15 @@
     setTimeout(() => { if (!think.classList.contains('open')) think.hidden = true; }, 450);
     if (lastFocus) lastFocus.focus();
   }
-  $('.think-btn').addEventListener('click', openThink);
+  const ME = window.ME;
+  $('.hello-bio').textContent = ME.bio;
+  $('.hello-links').innerHTML = ME.links.map(([l, u]) =>
+    `<li><a href="${u}" target="_blank" rel="noopener">${l}<span aria-hidden="true">↗</span></a></li>`).join('');
+  $('.think-btn').addEventListener('click', () => { openThink(); $('.think-panel').scrollTop = 0; });
+  $('.hello-btn').addEventListener('click', () => {
+    openThink();
+    setTimeout(() => $('#hello').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }), 350);
+  });
   $('.think-close').addEventListener('click', closeThink);
   $('.think-backdrop').addEventListener('click', closeThink);
 

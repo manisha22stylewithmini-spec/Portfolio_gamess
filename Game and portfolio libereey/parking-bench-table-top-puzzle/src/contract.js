@@ -15,8 +15,8 @@ export const TOTAL_LAPS = 5;
 export const MODEL_OPTIONS = [
   {
     id: "gemini-4-hydrogen",
-    label: "Gemini 4 Hydrogen",
-    shortLabel: "Gemini 4 Hydrogen",
+    label: "AI Racer",
+    shortLabel: "AI Racer",
     badge: "Low Thinking",
     demoId: "model-hydrogen",
   },
@@ -661,7 +661,7 @@ export const state = {
     phase: "setup",                     // "setup" | "countdown" | "racing" | "finished"
     totalLaps: TOTAL_LAPS,              // 5
     selectedModel: "gemini-4-hydrogen", // "gemini-4-hydrogen" | "gemini-decision-1"
-    opponentLabel: "Gemini 4 Hydrogen",
+    opponentLabel: "AI Racer",
     countdownValue: null,               // null | 3 | 2 | 1 | "GO"
     countdownRemainingSec: 0,
     elapsedMs: 0,                       // Overall race clock in ms (ticks every frame while phase === "racing")
@@ -707,7 +707,7 @@ export const state = {
   hydrogen: {
     mode: "live",
     modelId: "gemini-4-hydrogen",
-    modelDisplay: "Gemini 4 Hydrogen",
+    modelDisplay: "AI Racer",
     thinkingLevel: "low",
     status: "idle",
     errorMessage: "",

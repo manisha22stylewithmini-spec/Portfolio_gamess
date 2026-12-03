@@ -3407,7 +3407,7 @@ export function createCourtyardWorld(canvas) {
   // Tabletop Nameplate controllers
   let humanNameplate = null;
   let aiNameplate = null;
-  let pendingAiLabel = state.race?.opponentLabel || state.hydrogen?.modelDisplay || "Gemini 4 Hydrogen";
+  let pendingAiLabel = state.race?.opponentLabel || state.hydrogen?.modelDisplay || "AI Racer";
 
   // Steam wisps above stoneware mug
   const steamWisps = [];
@@ -3795,10 +3795,10 @@ export function createCourtyardWorld(canvas) {
   }
 
   /**
-   * Updates the AI back-board's tabletop nameplate (`"Gemini 4 Hydrogen"`, `"Decisions API"`).
+   * Updates the AI back-board's tabletop nameplate (`"AI Racer"`, `"Decisions API"`).
    */
   function setAiOpponentLabel(label) {
-    const clean = String(label || state.race?.opponentLabel || "Gemini 4 Hydrogen").trim();
+    const clean = String(label || state.race?.opponentLabel || "AI Racer").trim();
     pendingAiLabel = clean;
     if (aiNameplate) {
       aiNameplate.setLabel(clean);
@@ -3813,7 +3813,7 @@ export function createCourtyardWorld(canvas) {
 
   if (DEMO_EVENTS.MODEL_SELECTED) {
     subscribeBus(DEMO_EVENTS.MODEL_SELECTED, (e) => {
-      const nextLabel = e?.detail?.label || state.race?.opponentLabel || "Gemini 4 Hydrogen";
+      const nextLabel = e?.detail?.label || state.race?.opponentLabel || "AI Racer";
       setAiOpponentLabel(nextLabel);
     });
   }

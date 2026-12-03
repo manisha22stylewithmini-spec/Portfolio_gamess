@@ -1371,7 +1371,7 @@ export function initUI() {
     syncTimingTowerAndFeed(race, human, ai, modelOpt, opponentLabel);
   }
 
-  // Wire 2-Way Opponent Model Switcher (Gemini 4 Hydrogen | Decisions API)
+  // Wire 2-Way Opponent Model Switcher (AI Racer | Decisions API)
   for (const btn of modelSegBtns) {
     btn.addEventListener("click", () => {
       const modelId = btn.dataset.modelId || "gemini-4-hydrogen";

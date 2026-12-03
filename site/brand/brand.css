@@ -1,0 +1,28 @@
+/* Manisha Baroliya — shared brand layer injected into every game build */
+.mb-splash{position:fixed;inset:0;z-index:2147483646;display:grid;place-items:center;
+  background:rgba(241,238,232,.82);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);
+  font-family:Inter,system-ui,-apple-system,sans-serif;color:#17161a;transition:opacity .6s cubic-bezier(.72,0,.18,1),visibility 0s .6s}
+.mb-splash.out{opacity:0;visibility:hidden;pointer-events:none}
+.mb-splash-in{text-align:center;transform:translateY(8px);opacity:0;animation:mb-rise .7s cubic-bezier(.2,.8,.2,1) .05s forwards}
+.mb-splash img{width:min(220px,46vw);height:auto;display:block;margin:0 auto 18px}
+.mb-splash small{display:block;font-size:11px;letter-spacing:.28em;text-transform:uppercase;opacity:.6}
+.mb-splash strong{display:block;margin-top:8px;font:400 clamp(28px,6vw,56px)/1 Anton,Impact,'Arial Narrow',sans-serif;letter-spacing:.01em;text-transform:uppercase}
+.mb-splash em{display:block;margin-top:10px;font-style:normal;font-size:13px;opacity:.65}
+@keyframes mb-rise{to{transform:none;opacity:1}}
+
+.mb-badge{position:fixed;z-index:2147483645;display:flex;align-items:center;gap:8px;
+  padding:5px 6px;border-radius:999px;background:rgba(250,248,244,.92);
+  box-shadow:0 4px 18px rgba(0,0,0,.18),inset 0 0 0 1px rgba(255,255,255,.6);
+  font:500 12px/1 Inter,system-ui,-apple-system,sans-serif;color:#17161a;text-decoration:none;
+  opacity:.9;transition:opacity .25s,transform .25s,padding .3s}
+.mb-badge:hover,.mb-badge:focus-visible{opacity:1;transform:translateY(-1px);padding-right:14px}
+.mb-badge img{width:56px;height:auto;display:block}
+.mb-badge span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .35s cubic-bezier(.72,0,.18,1)}
+.mb-badge:hover span,.mb-badge:focus-visible span{max-width:220px}
+.mb-badge[data-pos="bl"]{left:12px;bottom:12px}
+.mb-badge[data-pos="br"]{right:12px;bottom:12px}
+.mb-badge[data-pos="tl"]{left:12px;top:12px}
+.mb-badge[data-pos="tr"]{right:12px;top:12px}
+@media (prefers-reduced-motion:reduce){.mb-splash,.mb-splash-in,.mb-badge,.mb-badge span{transition:none;animation:none;opacity:1;transform:none}}
+.mb-badge[data-pos="tc"]{left:50%;top:12px;transform:translateX(-50%)}
+.mb-badge[data-pos="tc"]:hover,.mb-badge[data-pos="tc"]:focus-visible{transform:translate(-50%,-1px)}

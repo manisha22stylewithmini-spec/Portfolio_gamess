@@ -13,7 +13,7 @@
  */
 
 export const MODEL_CATALOG = [
-  { id: "gemini-4-hydrogen", label: "Gemini 4 Hydrogen", badge: "Low Thinking" },
+  { id: "gemini-4-hydrogen", label: "AI Racer", badge: "Low Thinking" },
   { id: "gemini-decision-1", label: "Decisions API", badge: "0 Output Tokens" },
 ];
 

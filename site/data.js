@@ -233,3 +233,16 @@ window.THINKING = {
     ['Why the curtain?', 'Opening a series should feel like putting on a record: a short pause, the title, then the disc drops into place.']
   ]
 };
+
+window.ME = {
+  name: 'Manisha Baroliya',
+  role: 'Product & UX/UI Designer',
+  bio: "I'm a Product & UX/UI Designer based in New Delhi, India, with 3+ years shipping end-to-end design across 10+ SaaS and B2B platforms: design systems, dashboards and accessible interfaces. This library is where I play. Every disc is a game or interactive experiment I designed and built to learn something new about motion, 3D and how people play.",
+  links: [
+    ['LinkedIn', 'https://www.linkedin.com/in/manisha-baroliya-488016265'],
+    ['Behance', 'https://www.behance.net/manishabarol2023'],
+    ['Dribbble', 'https://dribbble.com/manisha_baroliya'],
+    ['Instagram', 'https://www.instagram.com/offical_manisha_baroliya'],
+    ['GitHub', 'https://github.com/manisha22stylewithmini-spec'],
+  ],
+};

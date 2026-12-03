@@ -395,8 +395,8 @@ body.in-series .lib-pill { opacity: 1; pointer-events: auto; }
 .why-step.seen li:nth-child(3) { transition-delay: .35s; }
 
 /* ================= Thinking panel ================= */
-.think-btn { color: inherit; transition: color .2s; white-space: nowrap; }
-.think-btn:hover { color: var(--ink); }
+.think-btn, .hello-btn { color: inherit; transition: color .2s; white-space: nowrap; }
+.think-btn:hover, .hello-btn:hover { color: var(--ink); }
 .think { position: fixed; inset: 0; z-index: 80; }
 .think[hidden] { display: none; }
 .think-backdrop { position: absolute; inset: 0; background: rgba(40,32,24,.28); opacity: 0; transition: opacity .45s var(--ease); }
@@ -488,3 +488,13 @@ body.in-series .lib-pill { opacity: 1; pointer-events: auto; }
   .player-devices { order: 3; width: 100%; justify-content: center; }
   .player-open { display: none !important; }
 }
+
+/* Say hello / about */
+.hello { margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--ink); scroll-margin-top: 20px; }
+.hello-logo { display: block; width: 150px; height: auto; margin-bottom: 14px; }
+.hello-bio { font-size: 15px; line-height: 1.6; color: var(--ink-2); margin-bottom: 18px; }
+.hello-links { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.hello-links a { display: inline-flex; gap: 6px; align-items: center; padding: 8px 14px; border-radius: 999px;
+  border: 1px solid var(--line); background: rgba(255,255,255,.55); color: var(--ink); text-decoration: none;
+  font-size: 13px; font-weight: 500; transition: background .2s, border-color .2s, transform .2s; }
+.hello-links a:hover, .hello-links a:focus-visible { background: var(--ink); color: var(--paper); border-color: var(--ink); transform: translateY(-1px); }

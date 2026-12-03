@@ -270,7 +270,7 @@ export default function App() {
             Pet Passport
           </h1>
           <p className="text-xl md:text-2xl font-serif italic opacity-90">
-            Send your furry friends on a global adventure with Gemini 3.1 Flash Image
+            Send your furry friends on a global adventure, designed by Manisha Baroliya
           </p>
         </header>
 
@@ -386,7 +386,7 @@ export default function App() {
           Pet Passport
         </h1>
         <p className="text-xl md:text-2xl font-serif italic opacity-90">
-          Send your furry friends on a global adventure with Gemini 3.1 Flash Image
+          Send your furry friends on a global adventure, designed by Manisha Baroliya
         </p>
       </header>
 
